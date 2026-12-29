@@ -61,7 +61,7 @@ cena('canteiro',el=>{const N=9,Rw=4,ord=[[1,2,3,4,5,6,7,8,9],[2,5,1,9,6,3,8,4,7]
 cena('imprime',el=>{const f=[[-150,-190],[170,-190],[170,-110],[-60,-110],[-60,-30],[130,-30],[130,45],[-60,45],[-60,190],[-150,190]],K=96;
   const OB=[{n:'Vaso',h:430,p:h=>Array.from({length:K},(_,i)=>{const a=i/K*TAU,r=112+38*Math.sin(h*3.7+.5)+15*Math.cos(7*(a+h*1.3));return[r*Math.cos(a),r*Math.sin(a)]})},
   {n:'Engrenagem',h:120,p:()=>Array.from({length:168},(_,i)=>{const a=i/168*TAU,k=(i%12);const r=k<5?222:k<6?208:k<11?182:196;return[r*Math.cos(a),r*Math.sin(a)]}),o:()=>Array.from({length:40},(_,i)=>[62*Math.cos(i/40*TAU),62*Math.sin(i/40*TAU)])},
-  {n:'Letra caixa',h:130,p:()=>f},
+  {n:'Marca Fentom',h:130,p:()=>f},
   {n:'Gabinete',h:170,p:h=>[[-190,-250],[-160,-280],[160,-280],[190,-250],[190,250],[160,280],[-160,280],[-190,250]],o:h=>h>.12?[[-168,-240],[-150,-258],[150,-258],[168,-240],[168,240],[150,258],[-150,258],[-168,240]]:null}];
   let k=0,pr=0,seg=0,ang=.62,man=0;const leg=Q('.cleg',el),L=()=>Math.round(OB[k].h/6.2);
   const s=tela(el,({x,W,H,t,dt,calm:c})=>{const o=OB[k],n=L();if(c)pr=n-.001;else if(pr<n)pr+=dt*n/7;else if((seg+=dt)>2.6){seg=0;pr=0;k=(k+1)%OB.length;F.set(k)}
