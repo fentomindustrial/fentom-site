@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://fentom.com.br/sitemap.xml
